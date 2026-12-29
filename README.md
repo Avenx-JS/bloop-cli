@@ -4,7 +4,7 @@ A coding agent for Avenx.js that runs in the terminal.
 
 ## Development
 
-Bloop runs on Node.js 22.12 or later. The build tools need 22.18 or later (or 24.11 or later).
+Bloop runs on Node.js 22.12 or later. Linting needs 22.13 or later.
 
 ```sh
 npm ci
