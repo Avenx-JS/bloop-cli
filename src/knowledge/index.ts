@@ -1,0 +1,2 @@
+/** Avenx documentation search. */
+export {};
